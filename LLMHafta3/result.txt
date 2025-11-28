@@ -1,0 +1,64 @@
+🤖 Model Performance Analyzer
+========================================
+Test Text: I love programming with Python. It's amazing for AI development and machine learning projects!
+
+📊 Results:
+----------------------------------------
+
+📊 GPT-2 Results:
+- Task: Text Generation
+- Time: 17.348 seconds
+- Memory: 10.89 GB
+- Output: I love programming with Python. It's amazing for AI development and machine learning projects!
+
+I love programming with Python. It's amazing for AI development and machine learning projects! I love programming with Python and Python-like programming languages.
+
+I love programming with Python and Python-like programming languages. I love programming with Python and Python-like programming languages.
+
+I love programming with Python and Python-like programming languages. I love programming with Python and Python-like programming languages.
+
+I love programming with Python and Python-like programming languages. I love programming with Python and Python-like programming languages.
+
+I love programming with Python and Python-like programming languages. I love programming with Python and Python-like programming languages.
+
+I love programming with Python and Python-like programming languages. I love programming with Python and Python-like programming languages.
+
+I love programming with Python and Python-like programming languages. I love programming with Python and Python-like programming languages.
+
+I love programming with Python and Python-like programming languages. I love programming with Python and Python-like programming languages.
+
+I love programming with Python and Python-like programming languages. I love programming with Python and Python-like programming languages.
+
+I love programming with Python and Python-like programming languages. I love programming
+
+📊 BERT Results:
+- Task: Sentiment Analysis
+- Time: 0.074 seconds
+- Memory: 11.07 GB
+- Output: POSITIVE (confidence: 1.00)
+
+📊 T5 Results:
+- Task: Summarization
+- Time: 1.145 seconds
+- Memory: 11.32 GB
+- Output: I love programming with Python. It's amazing for AI development and machine learning projects!
+
+🏆 Performance Summary:
+----------------------------------------
+- Fastest Model: BERT (0.074s)
+- Most Memory Efficient: GPT-2 (10.89GB)
+- Best for Generation: GPT-2
+- Best for Analysis: BERT
+- Best for Summarization: T5
+
+💡 Recommendation:
+----------------------------------------
+For quick sentiment analysis, use BERT.
+For creative text generation, use GPT-2.
+For summarizing long texts, use T5.
+
+📋 Detailed Analysis:
+----------------------------------------
+• BERT is 234.4x faster than GPT-2
+• BERT uses -1.6% less memory than GPT-2
+• T5 is the slowest but provides excellent summarization quality

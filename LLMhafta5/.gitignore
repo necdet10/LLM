@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
+
+# Virtual environments
+venv/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Data
+data/
+*.csv
+*.tsv
+*.parquet
+*.jsonl
+*.h5
+*.pickle
+*.pkl
+
+# Model checkpoints & weights
+checkpoints/
+models/
+*.bin
+*.pt
+*.ckpt
+*.safetensors
+*.hdf5
+*.model
+
+# Hugging Face cache
+~/.cache/huggingface/
+
+# Logs and outputs
+logs/
+output/
+*.out
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Misc
+*.zip
+*.tar.gz
+*.tmp
